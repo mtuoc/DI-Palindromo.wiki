@@ -1,3 +1,5 @@
+## Corpus paralelos y comparables
+
 [Tutorial: corpus paralelos disponibles](https://github.com/mtuoc/tutorials/wiki/Tutorial:-corpus-paralelos-disponibles)
 
 [Tutorial: Instrucciones de Unix básicas para el tratamiento de corpus textuales](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Instrucciones-de-Unix-b%C3%A1sicas-para-el-tratamiento-de-corpus-textuales)
@@ -9,4 +11,11 @@
 [Tutorial: Creación de corpus paralelos a partir de sitios webs](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-paralelos-a-partir-de-sitios-webs)
 
 [Tutorial: Creación de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia)
+
+## Entrenamiento de motores de traducción automática neuronal
+
+[Tutorial: entrenamiento de motores de traducción automática neuronal con Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial:-entrenamiento-de-modelos-de-alineaci%C3%B3n-con-fast_align-para-utilizarlos-con-MTUOC%E2%80%90server)
+
+Hay que tener en cuenta que Marian no es el único _toolkit_ para el entrenamiento de motores de traducción automática neuronal. Hasta hace poco [OpenNMT](https://github.com/OpenNMT/OpenNMT-py) también era muy popular y se utilizaba mucho. PERO este _toolkit_ está descontinuado y, aunque se pueda utilizar, no van a haber más actualizaciones. De OpenNMT ha surgido el proyecto [Eole](https://eole-nlp.github.io/eole/), que también iremos explorando. Por ahora sigue el Get Started instala Eole en un entorno virtual de Python y haz la "receta" [wmt17](https://github.com/eole-nlp/eole/tree/main/recipes/wmt17)
+
 
