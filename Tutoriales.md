@@ -18,4 +18,10 @@
 
 Hay que tener en cuenta que Marian no es el único _toolkit_ para el entrenamiento de motores de traducción automática neuronal. Hasta hace poco [OpenNMT](https://github.com/OpenNMT/OpenNMT-py) también era muy popular y se utilizaba mucho. PERO este _toolkit_ está descontinuado y, aunque se pueda utilizar, no van a haber más actualizaciones. De OpenNMT ha surgido el proyecto [Eole](https://eole-nlp.github.io/eole/), que también iremos explorando. Por ahora sigue el Get Started instala Eole en un entorno virtual de Python y haz la "receta" [wmt17](https://github.com/eole-nlp/eole/tree/main/recipes/wmt17)
 
+Si no se entrena con _guided alignment_ y queremos tener un motor que sea capaz de recuperar etiquetas XLM/HTML, será necesario entrenar un modelo de alineación externo. Esto se puede hacer con fast_align, como se explica en el siguiente tutorial:
+
+[Tutorial: entrenamiento de modelos de alineación con fast_align para utilizarlos con MTUOC‐server](https://github.com/mtuoc/tutorials/wiki/Tutorial:-entrenamiento-de-modelos-de-alineaci%C3%B3n-con-fast_align-para-utilizarlos-con-MTUOC%E2%80%90server)
+
+
+
 
