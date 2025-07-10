@@ -12,6 +12,16 @@
 
 [Tutorial: Creación de corpus comparables a partir de la Wikipedia](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Creaci%C3%B3n-de-corpus-comparables-a-partir-de-la-Wikipedia)
 
+## Conversión de memorias Trados a texto tabulado
+
+Para hacer esta conversión puedes utilizar los scripts de este repositorio: [https://github.com/mtuoc/MTUOC-SDLTM2tabtxt](https://github.com/mtuoc/MTUOC-SDLTM2tabtxt). 
+
+## Limpieza de corpus
+
+El script de limpieza se encuentra aquí: [https://github.com/mtuoc/MTUOC-clean-parallel-corpus](https://github.com/mtuoc/MTUOC-clean-parallel-corpus)
+
+En el siguiente tutorial se explica cómo utilizarlo: [https://github.com/mtuoc/tutorials/wiki/Tutorial:-Limpieza-de-corpus-paralelos](https://github.com/mtuoc/tutorials/wiki/Tutorial:-Limpieza-de-corpus-paralelos)
+
 ## Entrenamiento de motores de traducción automática neuronal
 
 [Tutorial: entrenamiento de motores de traducción automática neuronal con Marian](https://github.com/mtuoc/tutorials/wiki/Tutorial:-entrenamiento-de-motores-de-traducci%C3%B3n-autom%C3%A1tica-neuronal-con-Marian)
